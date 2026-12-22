@@ -1,0 +1,10 @@
+
+
+target/
+.idea/
+*.iml
+.env
+.env.*
+!.env.example
+http-client.private.env.json
+*.log

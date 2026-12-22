@@ -1,0 +1,12 @@
+
+POST http://localhost:8080/api/users
+Content-Type: application/json
+Authorization: Basic {{auth}}
+
+{
+  "email": "employee@example.com",
+  "password": "Employee@123",
+  "firstName": "Rahul",
+  "lastName": "Sharma",
+  "role": "EMPLOYEE"
+}
